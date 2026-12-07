@@ -1,4 +1,3 @@
-"""Rebuild and verify the expanded collection's coverage and reference-policy tables."""
 import argparse
 import csv
 import json
