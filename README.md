@@ -1,21 +1,15 @@
 # When Passage Search Misses the Evidence
 
-Reproduce the passage-retrieval results from anonymized, per-query observations. The release includes the historical study, the expanded contract comparisons, the QASPER validation set and the relevance audit. The replay runs locally with Python 3.12.
-
-## Download the data
-
-From the repository root, download the archive (30 MiB), verify its checksum and extract it into a fresh directory.
-
-```sh
-curl --fail --location --retry 3 --output data.zip \
-  https://axm-search-research.s3.amazonaws.com/when-passage-search-misses-the-evidence/data.zip &&
-  shasum -a 256 -c data.zip.sha256 &&
-  mkdir release && unzip -q data.zip -d release
-```
+This repository contains the numerical results and validation data for the passage-retrieval study. The archive includes anonymized per-query observations from the historical study, the expanded contract comparisons, the QASPER validation set and the relevance audit.
 
 ## Reproduce the results
 
+Use Python 3.12. Clone the repository, verify the included archive and extract it into a fresh directory.
+
 ```sh
+git clone https://github.com/axrati/when-passage-search-misses-the-evidence.git
+cd when-passage-search-misses-the-evidence
+shasum -a 256 -c data.zip.sha256 && mkdir release && unzip -q data.zip -d release
 python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r release/requirements.txt
@@ -28,3 +22,11 @@ The replay checks the archived files, reconstructs 53 compressed CSVs and valida
 The per-query data are in `reproduced/inputs/`. For a first look at the results, open `reproduced/historical/grid-rank-metrics.csv` or `reproduced/qasper/summary.csv`. The historical column definitions are in `release/historical/DATA-DICTIONARY.txt`, and the origins of the observations and grades are in `release/PROVENANCE.txt`.
 
 To rebuild the original searchable corpus from the publisher releases, see [Source datasets](SOURCES.md).
+
+## Download the archive only
+
+The 30 MiB ZIP includes the numerical datasets, replay scripts and a README. [Download data.zip](https://raw.githubusercontent.com/axrati/when-passage-search-misses-the-evidence/HEAD/data.zip) · [SHA-256 checksum](data.zip.sha256)
+
+```sh
+curl -fL --retry 3 -o data.zip https://raw.githubusercontent.com/axrati/when-passage-search-misses-the-evidence/HEAD/data.zip
+```
