@@ -1,0 +1,56 @@
+[
+  {
+    "id": "scifact",
+    "title": "SciFact (BEIR)",
+    "version": "beir-5f7d1de60b17",
+    "source_url": "https://github.com/beir-cellar/beir/blob/v2.2.0/README.md#available-datasets",
+    "terms_url": "https://github.com/allenai/scifact/blob/master/LICENSE.md",
+    "local_use": "Academic retrieval evaluation. The original claims and evidence annotations are CC BY 4.0. Its abstracts are from S2ORC under ODC-By 1.0. Retain component attribution.",
+    "files": [
+      {
+        "path": "scifact.zip",
+        "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+        "sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+        "bytes": 2816079,
+        "extract": true,
+        "publisher_md5": "5f7d1de60b170fc8027bb7898e2efca1"
+      }
+    ]
+  },
+  {
+    "id": "nfcorpus",
+    "title": "NFCorpus (BEIR)",
+    "version": "beir-a89dba18a62e",
+    "source_url": "https://github.com/beir-cellar/beir/blob/v2.2.0/README.md#available-datasets",
+    "terms_url": "https://www.cl.uni-heidelberg.de/statnlpgroup/nfcorpus/",
+    "local_use": "The original authors permit academic use and request a citation. Check the NutritionFacts.org terms for other uses of its content.",
+    "files": [
+      {
+        "path": "nfcorpus.zip",
+        "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+        "sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b",
+        "bytes": 2448432,
+        "extract": true,
+        "publisher_md5": "a89dba18a62ef92f7d323ec890a0d38d"
+      }
+    ]
+  },
+  {
+    "id": "fiqa",
+    "title": "FiQA-2018 (BEIR)",
+    "version": "beir-17918ed23cd0",
+    "source_url": "https://github.com/beir-cellar/beir/blob/v2.2.0/README.md#available-datasets",
+    "terms_url": "https://huggingface.co/datasets/BeIR/fiqa/blob/main/README.md",
+    "local_use": "The BEIR adaptation declares CC BY-SA 4.0. Retain source attribution and review applicable component terms before external processing or redistribution.",
+    "files": [
+      {
+        "path": "fiqa.zip",
+        "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip",
+        "sha256": "32c7df99ed21252fdfb2cf3f5673502a8d245ee0c44c4a133570d92ce2b3ad02",
+        "bytes": 17948027,
+        "extract": true,
+        "publisher_md5": "17918ed23cd04fb15047f73e6c3bd9d9"
+      }
+    ]
+  }
+]

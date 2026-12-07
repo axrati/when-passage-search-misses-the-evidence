@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sroie",
+    "title": "ICDAR 2019 Scanned Receipts OCR and Information Extraction, Urban Knupleš public repack v4",
+    "version": "kaggle-v4-e4502ab8",
+    "source_url": "https://www.kaggle.com/datasets/urbikn/sroie-datasetv2/versions/4",
+    "terms_url": "https://rrc.cvc.uab.es/?ch=13&com=downloads",
+    "local_use": "Public Kaggle version 4 of the ICDAR 2019 SROIE receipt collection, credited to Zheng Huang and colleagues. The original challenge portal requires registration. The organizers report 1,000 images in the competition paper. The specified repack supplies 626 train and 347 test JPEGs, each with matching eight-coordinate OCR transcriptions and entity labels. Preserve its exact data and original IDs. The six upstream LayoutLM companion files are excluded from study documents. Kaggle states 'Other (specified in description)' and attributes the data to the organizers. This catalog covers local acquisition. Verify original image, annotation and companion-file permissions independently before any redistribution or external processing.",
+    "publication_url": "https://arxiv.org/abs/2103.10213",
+    "files": [
+      {
+        "path": "SROIE_v4.zip",
+        "url": "https://www.kaggle.com/api/v1/datasets/download/urbikn/sroie-datasetv2?datasetVersionNumber=4",
+        "mirrors": [
+          "https://api.kaggle.com/v1/datasets/download/urbikn/sroie-datasetv2?datasetVersionNumber=4"
+        ],
+        "sha256": "e4502ab884e5fe49e138673f16f6fa72ae0d5fa1d59a2b59a860a2d75e534844",
+        "bytes": 874643738,
+        "extract": true
+      }
+    ]
+  }
+]

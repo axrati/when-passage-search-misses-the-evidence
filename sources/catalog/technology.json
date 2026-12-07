@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gitbugs",
+    "title": "GitBugs issue reports and duplicate links (nine projects)",
+    "version": "hf-0639b60045e4",
+    "source_url": "https://huggingface.co/datasets/av9ash/GitBugs/tree/0639b60045e4ffefef6242db19dfab7edf1fe6a1",
+    "terms_url": "https://huggingface.co/datasets/av9ash/GitBugs/blob/0639b60045e4ffefef6242db19dfab7edf1fe6a1/README.md",
+    "local_use": "All nine project report tables, all published duplicate-link tables and train/test splits present in this pinned data release, and its data card. The publisher declares CC BY 4.0. Keep tracker-authored text and personal information under separate external-processing and redistribution review. Use issue summaries and descriptions for coverage, project-qualified issue IDs for identity, and duplicate links only as private labels; an unlinked pair is unjudged. Notebooks are tooling rather than corpus files.",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/README.md",
+        "sha256": "362fc74bd15a61b066e8a42b08373919fb15a0bec61127b6ef8d818f14b3d9d3",
+        "bytes": 10620,
+        "extract": false
+      },
+      {
+        "path": "cassandra/cassandra_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs-combined.csv",
+        "sha256": "7a5270b482f9ebae39eaa1665dd35a0fbbc85cd9f71ac3666ee21b486fa17294",
+        "bytes": 5374,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/cassandra/cassandra_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "cassandra/cassandra_bugs-test.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs-test.csv",
+        "sha256": "3124916adeca2a9db3843435e4115ca7dc5abe7d759504ded8f7847c31b48ddb",
+        "bytes": 1120,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/cassandra/cassandra_bugs-test.csv"
+        ]
+      },
+      {
+        "path": "cassandra/cassandra_bugs-train.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs-train.csv",
+        "sha256": "3c8fc3963b5fca90f4dd25735ddda342595b7d1746e810d2fe2c719f27ed0a5b",
+        "bytes": 4276,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/cassandra/cassandra_bugs-train.csv"
+        ]
+      },
+      {
+        "path": "cassandra/cassandra_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs.csv",
+        "sha256": "9729009b618a1a122a0176f8fe9b93a3c30d57177ab76e278e1f835dbd488ff4",
+        "bytes": 7140763,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/cassandra/cassandra_bugs.csv"
+        ]
+      },
+      {
+        "path": "firefox/Firefox_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/firefox/Firefox_bugs-combined.csv",
+        "sha256": "5444f1ff71380331557526f2687547f9e7c6b370998445df088ee92d991d37ce",
+        "bytes": 113216,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/firefox/Firefox_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "firefox/Firefox_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/firefox/Firefox_bugs.csv",
+        "sha256": "49ee0350a70c289cc90111914552a7d6ea44f00250ba492c7ca7e88ca6e130a6",
+        "bytes": 59649078,
+        "extract": false
+      },
+      {
+        "path": "hadoop/hadoop_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs-combined.csv",
+        "sha256": "5d9978c8aaeb65fcaf2386fdd796a9023931dd4b66e3c5751f111db6624b6dc0",
+        "bytes": 2302,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hadoop/hadoop_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "hadoop/hadoop_bugs-test.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs-test.csv",
+        "sha256": "99fc259ff1d8e2055cdf693751203892fc0a3c0185e6b97dd2a41baffe6fcdd4",
+        "bytes": 502,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hadoop/hadoop_bugs-test.csv"
+        ]
+      },
+      {
+        "path": "hadoop/hadoop_bugs-train.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs-train.csv",
+        "sha256": "abc0f79a2bce64901b459df72999d7fe764095042346b6512bfeea4f6c60d6b3",
+        "bytes": 1822,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hadoop/hadoop_bugs-train.csv"
+        ]
+      },
+      {
+        "path": "hadoop/hadoop_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs.csv",
+        "sha256": "a04ac6238c39afaf97b9ffb2a416c1318dd85672a31e9a6dd74f64e199b77358",
+        "bytes": 2679496,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hadoop/hadoop_bugs.csv"
+        ]
+      },
+      {
+        "path": "hbase/hbase_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs-combined.csv",
+        "sha256": "eeae3194c4c63d07102f8886a8a90ad95256aab6db333a2a142149bc7dce4e4d",
+        "bytes": 1996,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hbase/hbase_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "hbase/hbase_bugs-test.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs-test.csv",
+        "sha256": "c6d071ee8a8262bcae792cb8ad31e1f422d7818d28840e34faa2486793569efa",
+        "bytes": 442,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hbase/hbase_bugs-test.csv"
+        ]
+      },
+      {
+        "path": "hbase/hbase_bugs-train.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs-train.csv",
+        "sha256": "935b053694f1bbbc9fd1acc7d412c46b13917c686586f17866bf2fdcf4b2c066",
+        "bytes": 1576,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hbase/hbase_bugs-train.csv"
+        ]
+      },
+      {
+        "path": "hbase/hbase_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs.csv",
+        "sha256": "673b37f9acde39578f88ec5cbb96801b6740a6e99d8b70fe2f7d0122756a5295",
+        "bytes": 5604769,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/hbase/hbase_bugs.csv"
+        ]
+      },
+      {
+        "path": "mozillacore/Core_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/mozillacore/Core_bugs-combined.csv",
+        "sha256": "74fee5a92362a8bc8952138d442d0145352db863c0b18e1595af1081f9bd4ac3",
+        "bytes": 330398,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/mozillacore/Core_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "mozillacore/Core_bugs.csv.zip",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/mozillacore/Core_bugs.csv.zip",
+        "sha256": "e68dbf78637b009d9cf9cbadecfa589927d3f07360f8262ee4733ea6c560d981",
+        "bytes": 67521891,
+        "extract": true
+      },
+      {
+        "path": "ms_vscode_bugs/vscode_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/ms_vscode_bugs/vscode_bugs-combined.csv",
+        "sha256": "4ebbfda0392fbbcd555f414f43549ac2d8eda6a314191f5ca0f3cfa2cfd52a22",
+        "bytes": 166102,
+        "extract": false
+      },
+      {
+        "path": "ms_vscode_bugs/vscode_bugs.csv.zip",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/ms_vscode_bugs/vscode_bugs.csv.zip",
+        "sha256": "ccd1b74e20d198e4429433ca320ffcc5140465f59d80081100d263c9b9ca129b",
+        "bytes": 10694745,
+        "extract": true,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/ms_vscode_bugs/vscode_bugs.csv.zip"
+        ]
+      },
+      {
+        "path": "seamonkey/SeaMonkey_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/seamonkey/SeaMonkey_bugs-combined.csv",
+        "sha256": "45326410cb2669a7b07f27ee354122229ecf98141ed277bd55e780746d1d1c4f",
+        "bytes": 2162,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/seamonkey/SeaMonkey_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "seamonkey/SeaMonkey_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/seamonkey/SeaMonkey_bugs.csv",
+        "sha256": "6e8cc0424fb5b7773dab5a843df34b832afcfc94fd4e9cc5e7df82cc1456dad7",
+        "bytes": 910661,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/seamonkey/SeaMonkey_bugs.csv"
+        ]
+      },
+      {
+        "path": "spark/spark_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs-combined.csv",
+        "sha256": "7040c4590cd86dfa2456937055c9d56c5f94b07921df12f0c93f42218aa99aaa",
+        "bytes": 9046,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/spark/spark_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "spark/spark_bugs-test.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs-test.csv",
+        "sha256": "e11e5028998f9843be062f33ab07f0f7f8e81e29bb5c00de61f9bba7886224de",
+        "bytes": 1834,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/spark/spark_bugs-test.csv"
+        ]
+      },
+      {
+        "path": "spark/spark_bugs-train.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs-train.csv",
+        "sha256": "c43d9b00ae352a3a35f31aa5243562dfa36ff7103d7caf0f5b480c379c64832d",
+        "bytes": 7234,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/spark/spark_bugs-train.csv"
+        ]
+      },
+      {
+        "path": "spark/spark_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs.csv",
+        "sha256": "34c18f07ab9877dfe15471d8356eb017b7658a87f0e1a20bf60043659ff1af02",
+        "bytes": 18665594,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/spark/spark_bugs.csv"
+        ]
+      },
+      {
+        "path": "thunderbird/Thunderbird_bugs-combined.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/thunderbird/Thunderbird_bugs-combined.csv",
+        "sha256": "c3e51fd01fa5866d1b9402a19aae3d1d7a0f38cb2f6cd915415cf9e7dc46dd91",
+        "bytes": 79532,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/thunderbird/Thunderbird_bugs-combined.csv"
+        ]
+      },
+      {
+        "path": "thunderbird/Thunderbird_bugs.csv",
+        "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/thunderbird/Thunderbird_bugs.csv",
+        "sha256": "bc76f68f69d8d6a9923b4f66fae11a8c333c43e8c7f708dbb6b70a052ad5f0d4",
+        "bytes": 14145246,
+        "extract": false,
+        "mirrors": [
+          "https://raw.githubusercontent.com/av9ash/gitbugs/eadf2d6794990a1aaa26d0ae15391f29f8969301/thunderbird/Thunderbird_bugs.csv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nist_sp800_53",
+    "title": "NIST SP 800-53 Rev. 5 security and privacy controls (OSCAL catalog)",
+    "version": "5.2.0-oscal-content-1.6.0",
+    "source_url": "https://github.com/usnistgov/oscal-content/tree/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5",
+    "terms_url": "https://github.com/usnistgov/oscal-content/blob/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/LICENSE.md",
+    "local_use": "The complete version 5.2.0 control catalog and embedded assessment procedures from OSCAL content release v1.6.0, pinned to its commit. Includes expanded/minified JSON, XML and YAML representations and the repository license and README. Use one canonical JSON copy for counts. NIST designates repository content public domain in the United States and applies CC0 worldwide to rights it holds. Preserve attribution, version and license. This is a reference catalog without search relevance judgments.",
+    "files": [
+      {
+        "path": "oscal-content-LICENSE.md",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/LICENSE.md",
+        "sha256": "9f0ddd1ed71f691bb483965a7c46e1315ab6cc28dac0426d4c3d27108aafde13",
+        "bytes": 2106,
+        "extract": false
+      },
+      {
+        "path": "oscal-content-README.md",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/README.md",
+        "sha256": "aac02306811bc73c6c1fb2d525002a7cdcf302ae96ba0427736a001a535be86b",
+        "bytes": 4342,
+        "extract": false
+      },
+      {
+        "path": "NIST_SP-800-53_rev5_catalog-min.json",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog-min.json",
+        "sha256": "1cbaf5f25aa1c70610324e278323f1d3be380b9183a0e1f44074976d5da55291",
+        "bytes": 4909051,
+        "extract": false
+      },
+      {
+        "path": "NIST_SP-800-53_rev5_catalog.json",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+        "sha256": "64ca6b4161de51ab6af098a7d101d326f14c95e1abf721396cd8a049e8115eeb",
+        "bytes": 10448237,
+        "extract": false
+      },
+      {
+        "path": "NIST_SP-800-53_rev5_catalog.xml",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/xml/NIST_SP-800-53_rev5_catalog.xml",
+        "sha256": "4181b9b7d7266c147de311290be219e251fc8a82dc210d753f52255f7b288a6d",
+        "bytes": 5766532,
+        "extract": false
+      },
+      {
+        "path": "NIST_SP-800-53_rev5_catalog.yaml",
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/yaml/NIST_SP-800-53_rev5_catalog.yaml",
+        "sha256": "cf93aa4bea5ad13c46c045c4a92c7dac605f99355ebc215567fcd5a78c6e90ac",
+        "bytes": 7339945,
+        "extract": false
+      }
+    ]
+  }
+]

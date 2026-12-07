@@ -1,0 +1,77 @@
+[
+  {
+    "id": "cuad",
+    "title": "Contract Understanding Atticus Dataset (CUAD v1)",
+    "version": "v1",
+    "source_url": "https://zenodo.org/records/4595826",
+    "terms_url": "https://www.atticusprojectai.org/legal/",
+    "local_use": "The Atticus Project releases CUAD under CC BY 4.0. Preserve author attribution, license and change notices. Includes complete source PDFs and text, labels, category descriptions and the authors' original train/test split files. Treat the full annotation tables and split files as evaluation inputs, separate from ranker views.",
+    "files": [
+      {
+        "path": "CUAD_v1.zip",
+        "url": "https://zenodo.org/records/4595826/files/CUAD_v1.zip?download=1",
+        "sha256": "88b694d99007d39777fa44cd72daf8297773d285dc3eab0091ba32078888d18e",
+        "bytes": 105883672,
+        "extract": true,
+        "mirrors": [
+          "https://zenodo.org/api/records/4595826/files/CUAD_v1.zip/content"
+        ]
+      },
+      {
+        "path": "CUAD_official_splits.zip",
+        "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/data.zip",
+        "sha256": "f8161d18bea4e9c05e78fa6dda61c19c846fb8087ea969c172753bc2f45b999a",
+        "bytes": 18309308,
+        "extract": true
+      },
+      {
+        "path": "category_descriptions.csv",
+        "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/category_descriptions.csv",
+        "sha256": "7499950ee04d2ed2841c0f8ec2ef96b91be039bc2ea3c4edcc36334a465b1f36",
+        "bytes": 8987,
+        "extract": false
+      },
+      {
+        "path": "CUAD_model_data_README.md",
+        "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/readme.md",
+        "sha256": "81108440df6af9612acffb2271f27cf231eceda806d3729e998578b50a00a854",
+        "bytes": 2140,
+        "extract": false
+      },
+      {
+        "path": "CUAD_datasheet.pdf",
+        "url": "https://huggingface.co/datasets/theatticusproject/cuad/resolve/a3c393f5d103fd0c516374e4fdff676c8176dcb1/CUAD_v1/CUAD%20v1%20ReadMe%20_%20Datasheet/Datasheet_for_Contract_Understanding_Atticus_Dataset_%28CUAD%29_v1.pdf",
+        "sha256": "6036d83a09a39cdea0bfb3c2a8e681668bbc62d79a32fd3822365291a36996d3",
+        "bytes": 159490,
+        "extract": false
+      }
+    ]
+  },
+  {
+    "id": "acord",
+    "title": "Atticus Clause Retrieval Dataset (ACORD)",
+    "version": "7ba1c6f2",
+    "source_url": "https://www.atticusprojectai.org/acord/",
+    "terms_url": "https://huggingface.co/datasets/theatticusproject/acord/blob/7ba1c6f2e0baaa32e78c78c2b02e9c57b102af4e/README.md",
+    "local_use": "The Atticus Project releases ACORD under CC BY 4.0. Preserve author attribution, license and change notices. The full publisher bundle includes the BEIR corpus and queries, separate native qrel splits, and original supplementary attorney ratings and query variants. Keep labels and supplemental ratings separate from ranker inputs.",
+    "files": [
+      {
+        "path": "ACORD.zip",
+        "url": "https://huggingface.co/datasets/theatticusproject/acord/resolve/7ba1c6f2e0baaa32e78c78c2b02e9c57b102af4e/ACORD%20Dataset%20%26%20ReadMe.zip",
+        "sha256": "c9e851456a14aed161033b856e9f40f3cc9f46cf7282c2007b143420e93a65c3",
+        "bytes": 3131196,
+        "extract": true,
+        "mirrors": [
+          "https://raw.githubusercontent.com/The-Atticus-Project/acord/942b33a7c6fed7ead362c7c296401086f8bc0321/ACORD%20Dataset%20%26%20ReadMe.zip"
+        ]
+      },
+      {
+        "path": "ACORD_README.md",
+        "url": "https://huggingface.co/datasets/theatticusproject/acord/resolve/7ba1c6f2e0baaa32e78c78c2b02e9c57b102af4e/README.md",
+        "sha256": "3429ac789ecd25288b3a4935b20b99d1ba44996ee02b6ccbfcacf8c8d5f36271",
+        "bytes": 4288,
+        "extract": false
+      }
+    ]
+  }
+]

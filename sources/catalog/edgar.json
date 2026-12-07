@@ -1,0 +1,18 @@
+[
+  {
+    "id": "edgar_ex10",
+    "title": "MIVA–Perot master services agreement, Exhibit 10.1",
+    "version": "0000950123-07-011075",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1094808/000095012307011075/y38003exv10w1.htm",
+    "terms_url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+    "local_use": "The approved SEC example is this accession and exhibit; EDGAR is a growing archive. Preserve filing provenance and redactions. Record the actual received byte hash.",
+    "files": [
+      {
+        "path": "y38003exv10w1.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1094808/000095012307011075/y38003exv10w1.htm",
+        "extract": false,
+        "first_capture": true
+      }
+    ]
+  }
+]

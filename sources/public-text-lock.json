@@ -1,0 +1,101 @@
+{
+  "additional_exact_rows_within_source": {
+    "acord": 97,
+    "cms_ma_denial": 0,
+    "cuad": 1,
+    "edgar_ex10": 0,
+    "fiqa": 2,
+    "gitbugs": 462,
+    "nfcorpus": 40,
+    "nist_sp800_53": 0,
+    "openfda_drug_enforcement": 0,
+    "scifact": 0,
+    "sroie": 4
+  },
+  "exact_text_groups_shared_across_sources": 5,
+  "plan_sha256": "1b4ee13e1c130b300b890ac2c68db3d47a49361384197e933a1836ede9724d0a",
+  "receipt_duplicate_image_groups": 15,
+  "receipt_image_groups_across_splits": 7,
+  "receipt_image_groups_sha256": "5cae4ad3d576f941941e40e6851bd21231553bd996ddd3e1c66fbdfb23280105",
+  "schema": "public-text-inventory-v1",
+  "source_lock_sha256": "676fcae06bf8624ee05c5ff0ce7fd1755dba68c1afbb3a80e4a02bfd99a1e300",
+  "sources": {
+    "acord": {
+      "empty_after_normalization": 0,
+      "records": 3931,
+      "rows_sha256": "e8054fe8d2d125e072af90480ffbf22c8025074b78c04e0059bf11a72b0dd792",
+      "searchable": 3931,
+      "word_count": 702118
+    },
+    "cms_ma_denial": {
+      "empty_after_normalization": 0,
+      "records": 3,
+      "rows_sha256": "2eb122b9646162f86df8ce88daab6784db42b3515508ba2df4313d40fcc10079",
+      "searchable": 3,
+      "word_count": 5422
+    },
+    "cuad": {
+      "empty_after_normalization": 0,
+      "records": 510,
+      "rows_sha256": "0c0c9b36b0be5b921fdf9dca894eccd40b4f21755271c7782ec8c77cce500175",
+      "searchable": 510,
+      "word_count": 4105883
+    },
+    "edgar_ex10": {
+      "empty_after_normalization": 0,
+      "records": 1,
+      "rows_sha256": "2b872df779256277be7857c679e0a28998e05f4fc387652f7cc7e8e0f8467f77",
+      "searchable": 1,
+      "word_count": 53231
+    },
+    "fiqa": {
+      "empty_after_normalization": 38,
+      "records": 57638,
+      "rows_sha256": "16a4650f5008547533b550f80419be052c1ff279ea3a15b36a22e08d547ac92c",
+      "searchable": 57600,
+      "word_count": 7993650
+    },
+    "gitbugs": {
+      "empty_after_normalization": 1,
+      "records": 192386,
+      "rows_sha256": "aacf88a662bccab3680185a4704219f5b0a83b861ba0226d72a45511d3d5130c",
+      "searchable": 192385,
+      "word_count": 73877510
+    },
+    "nfcorpus": {
+      "empty_after_normalization": 0,
+      "records": 3633,
+      "rows_sha256": "642c5d355a022d4196321f8260c1be0aa510e9e4856b5cc7e9c8e8360e16c430",
+      "searchable": 3633,
+      "word_count": 892973
+    },
+    "nist_sp800_53": {
+      "empty_after_normalization": 0,
+      "records": 1196,
+      "rows_sha256": "6031d95c67fc8c4d5cb631de6a3c7c424edf47ea8e8622fd77aa184cd255132d",
+      "searchable": 1196,
+      "word_count": 261568
+    },
+    "openfda_drug_enforcement": {
+      "empty_after_normalization": 0,
+      "records": 18202,
+      "rows_sha256": "35e6719209ff71135d4e4286f377fbf40ebeb6e890ecb870f643f488bca30ba2",
+      "searchable": 18202,
+      "word_count": 2236451
+    },
+    "scifact": {
+      "empty_after_normalization": 0,
+      "records": 5183,
+      "rows_sha256": "c8bb90ef08c877f9b2db4024e9ba760ee5f46391fdf574b95acd634749ad0f43",
+      "searchable": 5183,
+      "word_count": 1167876
+    },
+    "sroie": {
+      "empty_after_normalization": 0,
+      "records": 973,
+      "rows_sha256": "fdb10de64445cec581a784bf889b52df67c3fffc0493514e05a05b84dd646dd5",
+      "searchable": 973,
+      "word_count": 131603
+    }
+  }
+}

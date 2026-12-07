@@ -1,0 +1,409 @@
+{
+  "schema": "public-acquisition-lock-v1",
+  "sources": {
+    "acord": {
+      "version": "7ba1c6f2",
+      "catalog_sha256": "badd09c92a58d8bd3b389e07363f66bf75b1a7d51e6950ab626408d6eb4f0854",
+      "source_page": "https://www.atticusprojectai.org/acord/",
+      "terms_page": "https://huggingface.co/datasets/theatticusproject/acord/blob/7ba1c6f2e0baaa32e78c78c2b02e9c57b102af4e/README.md",
+      "source_files": [
+        {
+          "filename": "ACORD.zip",
+          "url": "https://huggingface.co/datasets/theatticusproject/acord/resolve/7ba1c6f2e0baaa32e78c78c2b02e9c57b102af4e/ACORD%20Dataset%20%26%20ReadMe.zip",
+          "bytes": 3131196,
+          "sha256": "c9e851456a14aed161033b856e9f40f3cc9f46cf7282c2007b143420e93a65c3"
+        },
+        {
+          "filename": "ACORD_README.md",
+          "url": "https://huggingface.co/datasets/theatticusproject/acord/resolve/7ba1c6f2e0baaa32e78c78c2b02e9c57b102af4e/README.md",
+          "bytes": 4288,
+          "sha256": "3429ac789ecd25288b3a4935b20b99d1ba44996ee02b6ccbfcacf8c8d5f36271"
+        }
+      ],
+      "inventory_sha256": "a0283cf30b35d770f93512f338a817d86fc2215b78f571a9a43f01863218f73a",
+      "inventory_file_count": 10
+    },
+    "cms_ma_denial": {
+      "version": "2025-01-english-458a53e0a6c1",
+      "catalog_sha256": "6f2cd7d18f01ac86711ed3dfbbaf2aae1be5bc30466f5c27854aeb688fc50f93",
+      "source_page": "https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ma-denial-notice",
+      "terms_page": "https://www.cms.gov/about-cms/web-policies-important-links/about-website/link-to-us",
+      "source_files": [
+        {
+          "filename": "integrated-denial-notice-form-instructions-cms-10003-eff-jan-2025.pdf",
+          "url": "https://www.cms.gov/files/document/integrated-denial-notice-form-instructions-cms-10003-eff-jan-2025.pdf",
+          "bytes": 255354,
+          "sha256": "7525445f00fbdef1bf06a10c5b4f9edeb2385ade8843cc160a3d46f5b1552de9"
+        },
+        {
+          "filename": "integrated-denial-notice-form-pdf-word-eff-jan-2025.zip",
+          "url": "https://www.cms.gov/files/zip/integrated-denial-notice-form-pdf-word-eff-jan-2025.zip",
+          "bytes": 233490,
+          "sha256": "458a53e0a6c1c879ce4be5612d9501e17aac5a40dd2b21b439a3f909cc9235f9"
+        },
+        {
+          "filename": "spanish-integrated-denial-notice-form-pdf-and-word-eff-jan-2025.zip",
+          "url": "https://www.cms.gov/files/zip/spanish-integrated-denial-notice-form-pdf-and-word-eff-jan-2025.zip",
+          "bytes": 350513,
+          "sha256": "23dcb7b314b79f40890f27e5e637232dd8cc98237e3f6f2ec56077bb7bdead88"
+        }
+      ],
+      "inventory_sha256": "74dc15d89adf9ba476cf4733618c06dea14b68f0ef75b5b14ad005748510652b",
+      "inventory_file_count": 7
+    },
+    "cuad": {
+      "version": "v1",
+      "catalog_sha256": "76e6e38a02afa716a78d9fe7bb59742dcf8db2ce0cd8d6387fbebd07445001ab",
+      "source_page": "https://zenodo.org/records/4595826",
+      "terms_page": "https://www.atticusprojectai.org/legal/",
+      "source_files": [
+        {
+          "filename": "CUAD_v1.zip",
+          "url": "https://zenodo.org/records/4595826/files/CUAD_v1.zip?download=1",
+          "bytes": 105883672,
+          "sha256": "88b694d99007d39777fa44cd72daf8297773d285dc3eab0091ba32078888d18e"
+        },
+        {
+          "filename": "CUAD_official_splits.zip",
+          "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/data.zip",
+          "bytes": 18309308,
+          "sha256": "f8161d18bea4e9c05e78fa6dda61c19c846fb8087ea969c172753bc2f45b999a"
+        },
+        {
+          "filename": "category_descriptions.csv",
+          "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/category_descriptions.csv",
+          "bytes": 8987,
+          "sha256": "7499950ee04d2ed2841c0f8ec2ef96b91be039bc2ea3c4edcc36334a465b1f36"
+        },
+        {
+          "filename": "CUAD_model_data_README.md",
+          "url": "https://raw.githubusercontent.com/The-Atticus-Project/cuad/67faa0e6023b04fcaae6cc09497ab00e5d63a2a2/readme.md",
+          "bytes": 2140,
+          "sha256": "81108440df6af9612acffb2271f27cf231eceda806d3729e998578b50a00a854"
+        },
+        {
+          "filename": "CUAD_datasheet.pdf",
+          "url": "https://huggingface.co/datasets/theatticusproject/cuad/resolve/a3c393f5d103fd0c516374e4fdff676c8176dcb1/CUAD_v1/CUAD%20v1%20ReadMe%20_%20Datasheet/Datasheet_for_Contract_Understanding_Atticus_Dataset_%28CUAD%29_v1.pdf",
+          "bytes": 159490,
+          "sha256": "6036d83a09a39cdea0bfb3c2a8e681668bbc62d79a32fd3822365291a36996d3"
+        }
+      ],
+      "inventory_sha256": "091e8b69e78c0ba2ba13c5b5062d014e84b61a34eeed2133481e5a5169ba0283",
+      "inventory_file_count": 1059
+    },
+    "edgar_ex10": {
+      "version": "0000950123-07-011075",
+      "catalog_sha256": "8607a096ca294ae85f274aab47dbcf748abb02d7ee6c0057da192eb888801d12",
+      "source_page": "https://www.sec.gov/Archives/edgar/data/1094808/000095012307011075/y38003exv10w1.htm",
+      "terms_page": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data",
+      "source_files": [
+        {
+          "filename": "y38003exv10w1.htm",
+          "url": "https://www.sec.gov/Archives/edgar/data/1094808/000095012307011075/y38003exv10w1.htm",
+          "bytes": 681438,
+          "sha256": "8135a389f21e2d36019894ba10633cc10591c13e46af1aca34ddd07dd992e5c2"
+        }
+      ],
+      "inventory_sha256": "386af1ff4ad98f42019979769ba1704ff8eb427c9ca1e7a16b3449276bfe9db7",
+      "inventory_file_count": 1
+    },
+    "fiqa": {
+      "version": "beir-17918ed23cd0",
+      "catalog_sha256": "c8d08e9d34bb75e6d56e784bd93e45658a6177611b2fc0dddf5d25c91caffafc",
+      "source_page": "https://github.com/beir-cellar/beir/blob/v2.2.0/README.md#available-datasets",
+      "terms_page": "https://huggingface.co/datasets/BeIR/fiqa/blob/main/README.md",
+      "source_files": [
+        {
+          "filename": "fiqa.zip",
+          "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip",
+          "bytes": 17948027,
+          "sha256": "32c7df99ed21252fdfb2cf3f5673502a8d245ee0c44c4a133570d92ce2b3ad02"
+        }
+      ],
+      "inventory_sha256": "12dea33916f6fcaedba633703fbe6eb224fbd46b6a1cdb2654595b4f60292a0a",
+      "inventory_file_count": 6
+    },
+    "gitbugs": {
+      "version": "hf-0639b60045e4",
+      "catalog_sha256": "d78ee0c0c9df06179a3b7b771cded655e08ee08311b80d1c2635561b7e92358d",
+      "source_page": "https://huggingface.co/datasets/av9ash/GitBugs/tree/0639b60045e4ffefef6242db19dfab7edf1fe6a1",
+      "terms_page": "https://huggingface.co/datasets/av9ash/GitBugs/blob/0639b60045e4ffefef6242db19dfab7edf1fe6a1/README.md",
+      "source_files": [
+        {
+          "filename": "README.md",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/README.md",
+          "bytes": 10620,
+          "sha256": "362fc74bd15a61b066e8a42b08373919fb15a0bec61127b6ef8d818f14b3d9d3"
+        },
+        {
+          "filename": "cassandra/cassandra_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs-combined.csv",
+          "bytes": 5374,
+          "sha256": "7a5270b482f9ebae39eaa1665dd35a0fbbc85cd9f71ac3666ee21b486fa17294"
+        },
+        {
+          "filename": "cassandra/cassandra_bugs-test.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs-test.csv",
+          "bytes": 1120,
+          "sha256": "3124916adeca2a9db3843435e4115ca7dc5abe7d759504ded8f7847c31b48ddb"
+        },
+        {
+          "filename": "cassandra/cassandra_bugs-train.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs-train.csv",
+          "bytes": 4276,
+          "sha256": "3c8fc3963b5fca90f4dd25735ddda342595b7d1746e810d2fe2c719f27ed0a5b"
+        },
+        {
+          "filename": "cassandra/cassandra_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/cassandra/cassandra_bugs.csv",
+          "bytes": 7140763,
+          "sha256": "9729009b618a1a122a0176f8fe9b93a3c30d57177ab76e278e1f835dbd488ff4"
+        },
+        {
+          "filename": "firefox/Firefox_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/firefox/Firefox_bugs-combined.csv",
+          "bytes": 113216,
+          "sha256": "5444f1ff71380331557526f2687547f9e7c6b370998445df088ee92d991d37ce"
+        },
+        {
+          "filename": "firefox/Firefox_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/firefox/Firefox_bugs.csv",
+          "bytes": 59649078,
+          "sha256": "49ee0350a70c289cc90111914552a7d6ea44f00250ba492c7ca7e88ca6e130a6"
+        },
+        {
+          "filename": "hadoop/hadoop_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs-combined.csv",
+          "bytes": 2302,
+          "sha256": "5d9978c8aaeb65fcaf2386fdd796a9023931dd4b66e3c5751f111db6624b6dc0"
+        },
+        {
+          "filename": "hadoop/hadoop_bugs-test.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs-test.csv",
+          "bytes": 502,
+          "sha256": "99fc259ff1d8e2055cdf693751203892fc0a3c0185e6b97dd2a41baffe6fcdd4"
+        },
+        {
+          "filename": "hadoop/hadoop_bugs-train.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs-train.csv",
+          "bytes": 1822,
+          "sha256": "abc0f79a2bce64901b459df72999d7fe764095042346b6512bfeea4f6c60d6b3"
+        },
+        {
+          "filename": "hadoop/hadoop_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hadoop/hadoop_bugs.csv",
+          "bytes": 2679496,
+          "sha256": "a04ac6238c39afaf97b9ffb2a416c1318dd85672a31e9a6dd74f64e199b77358"
+        },
+        {
+          "filename": "hbase/hbase_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs-combined.csv",
+          "bytes": 1996,
+          "sha256": "eeae3194c4c63d07102f8886a8a90ad95256aab6db333a2a142149bc7dce4e4d"
+        },
+        {
+          "filename": "hbase/hbase_bugs-test.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs-test.csv",
+          "bytes": 442,
+          "sha256": "c6d071ee8a8262bcae792cb8ad31e1f422d7818d28840e34faa2486793569efa"
+        },
+        {
+          "filename": "hbase/hbase_bugs-train.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs-train.csv",
+          "bytes": 1576,
+          "sha256": "935b053694f1bbbc9fd1acc7d412c46b13917c686586f17866bf2fdcf4b2c066"
+        },
+        {
+          "filename": "hbase/hbase_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/hbase/hbase_bugs.csv",
+          "bytes": 5604769,
+          "sha256": "673b37f9acde39578f88ec5cbb96801b6740a6e99d8b70fe2f7d0122756a5295"
+        },
+        {
+          "filename": "mozillacore/Core_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/mozillacore/Core_bugs-combined.csv",
+          "bytes": 330398,
+          "sha256": "74fee5a92362a8bc8952138d442d0145352db863c0b18e1595af1081f9bd4ac3"
+        },
+        {
+          "filename": "mozillacore/Core_bugs.csv.zip",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/mozillacore/Core_bugs.csv.zip",
+          "bytes": 67521891,
+          "sha256": "e68dbf78637b009d9cf9cbadecfa589927d3f07360f8262ee4733ea6c560d981"
+        },
+        {
+          "filename": "ms_vscode_bugs/vscode_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/ms_vscode_bugs/vscode_bugs-combined.csv",
+          "bytes": 166102,
+          "sha256": "4ebbfda0392fbbcd555f414f43549ac2d8eda6a314191f5ca0f3cfa2cfd52a22"
+        },
+        {
+          "filename": "ms_vscode_bugs/vscode_bugs.csv.zip",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/ms_vscode_bugs/vscode_bugs.csv.zip",
+          "bytes": 10694745,
+          "sha256": "ccd1b74e20d198e4429433ca320ffcc5140465f59d80081100d263c9b9ca129b"
+        },
+        {
+          "filename": "seamonkey/SeaMonkey_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/seamonkey/SeaMonkey_bugs-combined.csv",
+          "bytes": 2162,
+          "sha256": "45326410cb2669a7b07f27ee354122229ecf98141ed277bd55e780746d1d1c4f"
+        },
+        {
+          "filename": "seamonkey/SeaMonkey_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/seamonkey/SeaMonkey_bugs.csv",
+          "bytes": 910661,
+          "sha256": "6e8cc0424fb5b7773dab5a843df34b832afcfc94fd4e9cc5e7df82cc1456dad7"
+        },
+        {
+          "filename": "spark/spark_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs-combined.csv",
+          "bytes": 9046,
+          "sha256": "7040c4590cd86dfa2456937055c9d56c5f94b07921df12f0c93f42218aa99aaa"
+        },
+        {
+          "filename": "spark/spark_bugs-test.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs-test.csv",
+          "bytes": 1834,
+          "sha256": "e11e5028998f9843be062f33ab07f0f7f8e81e29bb5c00de61f9bba7886224de"
+        },
+        {
+          "filename": "spark/spark_bugs-train.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs-train.csv",
+          "bytes": 7234,
+          "sha256": "c43d9b00ae352a3a35f31aa5243562dfa36ff7103d7caf0f5b480c379c64832d"
+        },
+        {
+          "filename": "spark/spark_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/spark/spark_bugs.csv",
+          "bytes": 18665594,
+          "sha256": "34c18f07ab9877dfe15471d8356eb017b7658a87f0e1a20bf60043659ff1af02"
+        },
+        {
+          "filename": "thunderbird/Thunderbird_bugs-combined.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/thunderbird/Thunderbird_bugs-combined.csv",
+          "bytes": 79532,
+          "sha256": "c3e51fd01fa5866d1b9402a19aae3d1d7a0f38cb2f6cd915415cf9e7dc46dd91"
+        },
+        {
+          "filename": "thunderbird/Thunderbird_bugs.csv",
+          "url": "https://huggingface.co/datasets/av9ash/GitBugs/resolve/0639b60045e4ffefef6242db19dfab7edf1fe6a1/thunderbird/Thunderbird_bugs.csv",
+          "bytes": 14145246,
+          "sha256": "bc76f68f69d8d6a9923b4f66fae11a8c333c43e8c7f708dbb6b70a052ad5f0d4"
+        }
+      ],
+      "inventory_sha256": "0bde239a5e83285f8513a985ea1ca559c765266e9c4954279014dd47b668f160",
+      "inventory_file_count": 30
+    },
+    "nfcorpus": {
+      "version": "beir-a89dba18a62e",
+      "catalog_sha256": "02e6d49953b86ca01780c0be5dbf58bb97cff3a34af3147456378d21d3b1de03",
+      "source_page": "https://github.com/beir-cellar/beir/blob/v2.2.0/README.md#available-datasets",
+      "terms_page": "https://www.cl.uni-heidelberg.de/statnlpgroup/nfcorpus/",
+      "source_files": [
+        {
+          "filename": "nfcorpus.zip",
+          "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+          "bytes": 2448432,
+          "sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+        }
+      ],
+      "inventory_sha256": "60416bf1be7f9eb3c71a21a4a879b27e154e85d709e4f1d26701b1289b74c82c",
+      "inventory_file_count": 6
+    },
+    "nist_sp800_53": {
+      "version": "5.2.0-oscal-content-1.6.0",
+      "catalog_sha256": "ab93ecfcf3e5f8b74da79d0446884840cf513d6f0362c9c3b84357a384157783",
+      "source_page": "https://github.com/usnistgov/oscal-content/tree/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5",
+      "terms_page": "https://github.com/usnistgov/oscal-content/blob/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/LICENSE.md",
+      "source_files": [
+        {
+          "filename": "oscal-content-LICENSE.md",
+          "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/LICENSE.md",
+          "bytes": 2106,
+          "sha256": "9f0ddd1ed71f691bb483965a7c46e1315ab6cc28dac0426d4c3d27108aafde13"
+        },
+        {
+          "filename": "oscal-content-README.md",
+          "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/README.md",
+          "bytes": 4342,
+          "sha256": "aac02306811bc73c6c1fb2d525002a7cdcf302ae96ba0427736a001a535be86b"
+        },
+        {
+          "filename": "NIST_SP-800-53_rev5_catalog-min.json",
+          "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog-min.json",
+          "bytes": 4909051,
+          "sha256": "1cbaf5f25aa1c70610324e278323f1d3be380b9183a0e1f44074976d5da55291"
+        },
+        {
+          "filename": "NIST_SP-800-53_rev5_catalog.json",
+          "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+          "bytes": 10448237,
+          "sha256": "64ca6b4161de51ab6af098a7d101d326f14c95e1abf721396cd8a049e8115eeb"
+        },
+        {
+          "filename": "NIST_SP-800-53_rev5_catalog.xml",
+          "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/xml/NIST_SP-800-53_rev5_catalog.xml",
+          "bytes": 5766532,
+          "sha256": "4181b9b7d7266c147de311290be219e251fc8a82dc210d753f52255f7b288a6d"
+        },
+        {
+          "filename": "NIST_SP-800-53_rev5_catalog.yaml",
+          "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/yaml/NIST_SP-800-53_rev5_catalog.yaml",
+          "bytes": 7339945,
+          "sha256": "cf93aa4bea5ad13c46c045c4a92c7dac605f99355ebc215567fcd5a78c6e90ac"
+        }
+      ],
+      "inventory_sha256": "916734e7fe1efcf359bfd2bbd4ac961fbc33d94fb76bbb7ef47850de42dd5688",
+      "inventory_file_count": 6
+    },
+    "openfda_drug_enforcement": {
+      "version": "export-2026-11-30-072992deeb27",
+      "catalog_sha256": "f42a5e85a65bec3669ba95fde698e263692157890631e7fe1359b3d3c36844cd",
+      "source_page": "https://open.fda.gov/apis/drug/enforcement/download/",
+      "terms_page": "https://open.fda.gov/terms/",
+      "source_files": [
+        {
+          "filename": "drug-enforcement-0001-of-0001.json.zip",
+          "url": "https://download.open.fda.gov/drug/enforcement/drug-enforcement-0001-of-0001.json.zip",
+          "bytes": 4115842,
+          "sha256": "072992deeb27aed911b1f7ce1971ee9d64c5bb368b14a470ea2f9d692994b0e8"
+        }
+      ],
+      "inventory_sha256": "eb0924b0f50cb1ec62d5c0cede4b4c2ff1865047b24ca3c20b671cedcb4df14d",
+      "inventory_file_count": 2
+    },
+    "scifact": {
+      "version": "beir-5f7d1de60b17",
+      "catalog_sha256": "19ffe8b0caad3837e15d2fda438768ba0b3f42b3d88e35554241af4c5caca3bc",
+      "source_page": "https://github.com/beir-cellar/beir/blob/v2.2.0/README.md#available-datasets",
+      "terms_page": "https://github.com/allenai/scifact/blob/master/LICENSE.md",
+      "source_files": [
+        {
+          "filename": "scifact.zip",
+          "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+          "bytes": 2816079,
+          "sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165"
+        }
+      ],
+      "inventory_sha256": "6f3ad654cf0b56008e62d2abdd62dc867463c96f0293c76b9d3d68849d251006",
+      "inventory_file_count": 5
+    },
+    "sroie": {
+      "version": "kaggle-v4-e4502ab8",
+      "catalog_sha256": "695eb83271f4893bee180e5980615cb652174734b216a49e48c0ddabb23cfe72",
+      "source_page": "https://www.kaggle.com/datasets/urbikn/sroie-datasetv2/versions/4",
+      "terms_page": "https://rrc.cvc.uab.es/?ch=13&com=downloads",
+      "source_files": [
+        {
+          "filename": "SROIE_v4.zip",
+          "url": "https://www.kaggle.com/api/v1/datasets/download/urbikn/sroie-datasetv2?datasetVersionNumber=4",
+          "bytes": 874643738,
+          "sha256": "e4502ab884e5fe49e138673f16f6fa72ae0d5fa1d59a2b59a860a2d75e534844"
+        }
+      ],
+      "inventory_sha256": "4bce24c99b3bbb7d88db6c74f7480a7f174122ebd46b2e6f110e2bab3bc51f55",
+      "inventory_file_count": 2926
+    }
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "openfda_drug_enforcement",
+    "title": "openFDA drug recall enforcement reports",
+    "version": "export-2026-11-30-072992deeb27",
+    "source_url": "https://open.fda.gov/apis/drug/enforcement/download/",
+    "terms_url": "https://open.fda.gov/terms/",
+    "local_use": "Pharmaceutical operations reference. The FDA generally releases openFDA data under CC0 subject to source-specific exceptions. Preserve the embedded FDA terms, license and disclaimer. Review included components before redistribution or sending data to a provider.",
+    "publisher_release": {
+      "download_index": "https://api.fda.gov/download.json",
+      "index_entry": "results.drug.enforcement",
+      "export_date": "2026-11-30",
+      "partition_count": 1,
+      "records": 18202,
+      "event_count": 4772,
+      "units": "18,201 entries have distinct nonempty recall numbers. One entry has a blank recall number and is identified locally by event ID and canonical row digest. Multiple records may share a recall event and should stay grouped. There are no native retrieval judgments.",
+      "replay": "FDA periodically replaces the contents at this URL. The archive records its release date and record count. Preserve the checksummed original for future offline imports if newer publisher bytes do not match."
+    },
+    "files": [
+      {
+        "path": "drug-enforcement-0001-of-0001.json.zip",
+        "url": "https://download.open.fda.gov/drug/enforcement/drug-enforcement-0001-of-0001.json.zip",
+        "bytes": 4115842,
+        "sha256": "072992deeb27aed911b1f7ce1971ee9d64c5bb368b14a470ea2f9d692994b0e8",
+        "extract": true
+      }
+    ]
+  },
+  {
+    "id": "cms_ma_denial",
+    "title": "CMS Medicare Advantage Notice of Denial of Medical Coverage (or Payment), CMS-10003",
+    "version": "2025-01-english-458a53e0a6c1",
+    "source_url": "https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ma-denial-notice",
+    "terms_url": "https://www.cms.gov/about-cms/web-policies-important-links/about-website/link-to-us",
+    "local_use": "Public CMS blank templates and instructions for healthcare administration. CMS describes CMS.gov as a public-domain website and permits linking. Preserve CMS attribution and review file-specific third-party content and marks before redistribution.",
+    "publisher_release": {
+      "effective_month": "2025-01",
+      "form_id": "CMS-10003",
+      "published_downloads": 3,
+      "units": "One English blank form and its Spanish translation, each distributed in Word and PDF, plus one English instruction PDF. These are templates and parallel renditions; no native retrieval judgments or patient records are included.",
+      "replay": "CMS uses dated download names but may replace bytes under the same name. Preserve the three originals and validate the release digests on replay."
+    },
+    "files": [
+      {
+        "path": "integrated-denial-notice-form-instructions-cms-10003-eff-jan-2025.pdf",
+        "url": "https://www.cms.gov/files/document/integrated-denial-notice-form-instructions-cms-10003-eff-jan-2025.pdf",
+        "bytes": 255354,
+        "sha256": "7525445f00fbdef1bf06a10c5b4f9edeb2385ade8843cc160a3d46f5b1552de9",
+        "extract": false
+      },
+      {
+        "path": "integrated-denial-notice-form-pdf-word-eff-jan-2025.zip",
+        "url": "https://www.cms.gov/files/zip/integrated-denial-notice-form-pdf-word-eff-jan-2025.zip",
+        "bytes": 233490,
+        "sha256": "458a53e0a6c1c879ce4be5612d9501e17aac5a40dd2b21b439a3f909cc9235f9",
+        "extract": true
+      },
+      {
+        "path": "spanish-integrated-denial-notice-form-pdf-and-word-eff-jan-2025.zip",
+        "url": "https://www.cms.gov/files/zip/spanish-integrated-denial-notice-form-pdf-and-word-eff-jan-2025.zip",
+        "bytes": 350513,
+        "sha256": "23dcb7b314b79f40890f27e5e637232dd8cc98237e3f6f2ec56077bb7bdead88",
+        "extract": true
+      }
+    ]
+  }
+]
